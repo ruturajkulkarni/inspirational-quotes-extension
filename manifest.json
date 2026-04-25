@@ -11,5 +11,11 @@
     "48": "icons/icon48.png",
     "128": "icons/icon128.png"
   },
-  "permissions": ["topSites"]
+  "permissions": ["topSites"],
+  "host_permissions": [
+    "https://en.wikipedia.org/*",
+    "https://upload.wikimedia.org/*",
+    "https://fonts.googleapis.com/*",
+    "https://fonts.gstatic.com/*"
+  ]
 }
