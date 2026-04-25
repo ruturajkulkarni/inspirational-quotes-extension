@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Daily Inspiration",
+  "version": "1.0.0",
+  "description": "Start every new tab with an inspirational quote to fuel your day.",
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": ["topSites"]
+}
